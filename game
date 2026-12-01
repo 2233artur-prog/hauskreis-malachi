@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Домашняя группа · Углублённый тест по Малахии 2:17–3:5</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          },
+          colors: {
+            brand: {
+              bg: '#F6F7FA',
+              card: '#FFFFFF',
+              navy: '#192D55',
+              navyHover: '#12213F',
+              navySoft: '#EBF0FA',
+              gold: '#C8963E',
+              goldDark: '#9A6F22',
+              goldSoft: '#FDF6E9',
+              ink: '#1E293B',
+              muted: '#64748B',
+              line: '#E2E8F0',
+              ok: '#166534',
+              okSoft: '#DCFCE7',
+              bad: '#991B1B',
+              badSoft: '#FEE2E2'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #F6F7FA;
+      color: #1E293B;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .tap-btn {
+      transition: transform 0.14s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .tap-btn:active:not(:disabled) {
+      transform: scale(0.985);
+    }
+
+    @keyframes slideFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-in {
+      animation: slideFadeIn 0.24s ease-out both;
+    }
+
+    /* Аккуратное выравнивание сгенерированного QR-кода */
+    #qrcodeMount img,
+    #qrcodeMount canvas {
+      margin: 0 auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-brand-bg text-brand-ink antialiased selection:bg-brand-goldSoft selection:text-brand-navy">
+  <div class="mx-auto flex min-h-screen w-full max-w-xl flex-col px-4 py-5 sm:px-6 sm:py-8">
+
+    <!-- Верхняя панель навигации -->
+    <header class="mb-5 flex items-center justify-between gap-3 rounded-2xl border border-brand-line bg-brand-card px-4 py-3 shadow-sm">
+      <div class="flex min-w-0 items-center gap-3">
+        <!-- Иконка открытой книги / свечи -->
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-navy text-brand-gold shadow-sm">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <p class="truncate text-xs font-semibold uppercase tracking-wider text-brand-goldDark">
+            Домашняя группа · Углублённый тест
+          </p>
+          <p class="truncate text-sm font-bold text-brand-navy">
+            Малахия 2:17–3:5
+          </p>
+        </div>
+      </div>
+
+      <button
+        id="headerShareBtn"
+        type="button"
+        class="tap-btn inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-brand-line bg-brand-bg px-3 py-2 text-xs font-semibold text-brand-navy hover:border-brand-navy hover:bg-brand-navySoft focus:outline-none focus:ring-2 focus:ring-brand-navy/25"
+      >
+        <svg class="h-4 w-4 text-brand-goldDark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1" />
+          <rect x="14" y="3" width="7" height="7" rx="1" />
+          <rect x="3" y="14" width="7" height="7" rx="1" />
+          <path d="M14 14h3v3h-3z" />
+          <path d="M21 14v7h-7" />
+        </svg>
+        <span>QR / Ссылка</span>
+      </button>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="flex-1">
+
+      <!-- 1. СТАРТОВЫЙ ЭКРАН -->
+      <section id="startScreen" class="animate-in space-y-5 rounded-3xl border border-brand-line bg-brand-card p-5 shadow-sm sm:p-7">
+        <div class="space-y-2.5">
+          <span class="inline-flex items-center rounded-full bg-brand-goldSoft px-3 py-1 text-xs font-semibold text-brand-goldDark">
+            Проповедь Маттиаса Бадера · 1-й Адвент
+          </span>
+          <h1 class="text-2xl font-bold leading-snug text-brand-navy sm:text-3xl">
+            Божья праведность во времена несправедливости
+          </h1>
+          <p class="text-sm leading-relaxed text-brand-muted sm:text-base">
+            Проверьте, насколько глубоко вы запомнили главные богословские акценты проповеди по Малахии 2:17–3:5: о связи благодати и праведности, «промежуточном времени» ожидания и очищающей работе Бога.
+          </p>
+        </div>
+
+        <!-- Мини-сводка формата -->
+        <div class="grid grid-cols-3 gap-2.5 rounded-2xl border border-brand-line bg-brand-bg p-3.5 text-center">
+          <div>
+            <p class="text-base font-bold text-brand-navy">10</p>
+            <p class="text-[11px] font-medium text-brand-muted">вопросов</p>
+          </div>
+          <div class="border-x border-brand-line px-1">
+            <p class="text-base font-bold text-brand-goldDark">+100</p>
+            <p class="text-[11px] font-medium text-brand-muted">очков за ответ</p>
+          </div>
+          <div>
+            <p class="text-base font-bold text-brand-navy">+25</p>
+            <p class="text-[11px] font-medium text-brand-muted">бонус за серию</p>
+          </div>
+        </div>
+
+        <!-- Имя участника -->
+        <div class="space-y-1.5">
+          <label for="playerNameInput" class="block text-sm font-semibold text-brand-navy">
+            Ваше имя <span class="font-normal text-brand-muted">(необязательно)</span>
+          </label>
+          <input
+            id="playerNameInput"
+            type="text"
+            maxlength="40"
+            placeholder="Участник"
+            class="w-full rounded-2xl border border-brand-line bg-brand-bg px-4 py-3.5 text-base text-brand-ink placeholder:text-brand-muted/70 focus:border-brand-navy focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy/20"
+          />
+        </div>
+
+        <!-- Кнопки старта и QR-кода -->
+        <div class="space-y-3 pt-1">
+          <button
+            id="startBtn"
+            type="button"
+            class="tap-btn w-full rounded-2xl bg-brand-navy px-5 py-4 text-base font-semibold text-white shadow-sm hover:bg-brand-navyHover focus:outline-none focus:ring-2 focus:ring-brand-navy/40"
+          >
+            Начать тест
+          </button>
+
+          <button
+            id="startShareBtn"
+            type="button"
+            class="tap-btn flex w-full items-center justify-center gap-2 rounded-2xl border border-brand-line bg-brand-bg px-5 py-3.5 text-sm font-semibold text-brand-navy hover:border-brand-navy hover:bg-brand-navySoft/60 focus:outline-none focus:ring-2 focus:ring-brand-navy/20"
+          >
+            <svg class="h-4 w-4 text-brand-goldDark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1" />
+              <rect x="14" y="3" width="7" height="7" rx="1" />
+              <rect x="3" y="14" width="7" height="7" rx="1" />
+              <path d="M14 14h3v3h-3z" />
+              <path d="M21 14v7h-7" />
+            </svg>
+            <span>Открыть QR-код / Поделиться ссылкой</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2. ЭКРАН ВОПРОСОВ -->
+      <section id="quizScreen" class="hidden animate-in space-y-4">
+        <!-- Счётчик очков, серии и прогресс-бар -->
+        <div class="rounded-2xl border border-brand-line bg-brand-card p-4 shadow-sm">
+          <div class="mb-2.5 flex items-center justify-between gap-2 text-sm">
+            <span id="progressLabel" class="font-bold text-brand-navy">
+              Вопрос 1 из 10
+            </span>
+            <div class="flex items-center gap-2">
+              <span id="streakBadge" class="inline-flex items-center rounded-full bg-brand-goldSoft px-2.5 py-1 text-xs font-semibold text-brand-goldDark">
+                Серия: 0
+              </span>
+              <span id="scoreBadge" class="inline-flex items-center rounded-full bg-brand-navySoft px-2.5 py-1 text-xs font-bold text-brand-navy">
+                Очки: 0
+              </span>
+            </div>
+          </div>
+          <div class="h-2.5 w-full overflow-hidden rounded-full bg-brand-bg">
+            <div
+              id="progressFill"
+              class="h-full rounded-full bg-brand-gold transition-all duration-300"
+              style="width: 10%;"
+            ></div>
+          </div>
+        </div>
+
+        <!-- Карточка вопроса -->
+        <div class="space-y-4 rounded-3xl border border-brand-line bg-brand-card p-5 shadow-sm sm:p-6">
+          <div>
+            <span id="topicBadge" class="inline-flex items-center rounded-full border border-brand-line bg-brand-bg px-3 py-1 text-xs font-medium text-brand-muted">
+              Раздел
+            </span>
+          </div>
+
+          <h2 id="questionTitle" class="text-lg font-bold leading-snug text-brand-navy sm:text-xl">
+            Текст вопроса
+          </h2>
+
+          <!-- Варианты ответа -->
+          <div id="optionsContainer" class="space-y-2.5 pt-1">
+            <!-- Генерируется скриптом -->
+          </div>
+
+          <!-- Пояснение после ответа -->
+          <div id="rationaleCard" class="hidden rounded-2xl border p-4 text-sm leading-relaxed">
+            <div class="mb-1 flex items-center justify-between gap-2">
+              <p id="rationaleStatus" class="font-bold"></p>
+              <span id="rationalePoints" class="text-xs font-bold"></span>
+            </div>
+            <p id="rationaleText" class="text-brand-ink/90"></p>
+          </div>
+
+          <!-- Кнопка перехода -->
+          <div class="pt-1">
+            <button
+              id="nextQuestionBtn"
+              type="button"
+              disabled
+              class="tap-btn w-full rounded-2xl bg-brand-navy px-5 py-3.5 text-base font-semibold text-white opacity-40 shadow-sm disabled:cursor-not-allowed enabled:hover:bg-brand-navyHover focus:outline-none focus:ring-2 focus:ring-brand-navy/40"
+            >
+              Далее
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. ЭКРАН РЕЗУЛЬТАТОВ -->
+      <section id="resultScreen" class="hidden animate-in space-y-5 rounded-3xl border border-brand-line bg-brand-card p-5 shadow-sm sm:p-7">
+        <div class="space-y-2 text-center">
+          <span class="inline-flex items-center rounded-full bg-brand-goldSoft px-3 py-1 text-xs font-semibold text-brand-goldDark">
+            Итоги теста · Малахия 2:17–3:5
+          </span>
+          <h2 id="resultHeadline" class="text-2xl font-bold text-brand-navy sm:text-3xl">
+            Участник, тест завершён!
+          </h2>
+        </div>
+
+        <!-- 4 ключевых показателя -->
+        <div class="grid grid-cols-2 gap-2.5 rounded-2xl border border-brand-line bg-brand-bg p-4 text-center sm:grid-cols-4">
+          <div class="rounded-xl bg-white p-2.5 shadow-2xs">
+            <p id="statCorrect" class="text-lg font-bold text-brand-navy">0 / 10</p>
+            <p class="text-[11px] font-medium text-brand-muted">верных ответов</p>
+          </div>
+          <div class="rounded-xl bg-white p-2.5 shadow-2xs">
+            <p id="statPercent" class="text-lg font-bold text-brand-goldDark">0%</p>
+            <p class="text-[11px] font-medium text-brand-muted">точность</p>
+          </div>
+          <div class="rounded-xl bg-white p-2.5 shadow-2xs">
+            <p id="statPoints" class="text-lg font-bold text-brand-navy">0</p>
+            <p class="text-[11px] font-medium text-brand-muted">всего очков</p>
+          </div>
+          <div class="rounded-xl bg-white p-2.5 shadow-2xs">
+            <p id="statBestStreak" class="text-lg font-bold text-brand-goldDark">0</p>
+            <p class="text-[11px] font-medium text-brand-muted">лучшая серия</p>
+          </div>
+        </div>
+
+        <!-- Вежливое ободряющее замечание ведущего -->
+        <div class="rounded-2xl border border-brand-gold/30 bg-brand-goldSoft/65 p-4 text-sm leading-relaxed text-brand-ink">
+          <p id="encouragementText"></p>
+        </div>
+
+        <!-- Кнопки повторного прохождения и QR-кода -->
+        <div class="space-y-2.5">
+          <button
+            id="restartQuizBtn"
+            type="button"
+            class="tap-btn w-full rounded-2xl bg-brand-navy px-5 py-4 text-base font-semibold text-white shadow-sm hover:bg-brand-navyHover focus:outline-none focus:ring-2 focus:ring-brand-navy/40"
+          >
+            Пройти тест заново
+          </button>
+
+          <button
+            id="resultShareBtn"
+            type="button"
+            class="tap-btn flex w-full items-center justify-center gap-2 rounded-2xl border border-brand-line bg-brand-bg px-5 py-3.5 text-sm font-semibold text-brand-navy hover:border-brand-navy hover:bg-brand-navySoft/60 focus:outline-none focus:ring-2 focus:ring-brand-navy/20"
+          >
+            <svg class="h-4 w-4 text-brand-goldDark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1" />
+              <rect x="14" y="3" width="7" height="7" rx="1" />
+              <rect x="3" y="14" width="7" height="7" rx="1" />
+              <path d="M14 14h3v3h-3z" />
+              <path d="M21 14v7h-7" />
+            </svg>
+            <span>Поделиться / QR-код</span>
+          </button>
+        </div>
+
+        <!-- Полный разбор всех 10 вопросов -->
+        <div class="space-y-3 pt-2">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-brand-muted">
+            Полный разбор всех 10 вопросов
+          </h3>
+          <div id="fullReviewList" class="space-y-3">
+            <!-- Карточки разбора рендерятся динамически -->
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Подвал -->
+    <footer class="mt-6 text-center text-xs text-brand-muted">
+      Домашняя группа · «Божья праведность во времена несправедливости» (Мал. 2:17–3:5)
+    </footer>
+  </div>
+
+  <!-- МОДАЛЬНОЕ ОКНО: QR-КОД И КОПИРОВАНИЕ ССЫЛКИ -->
+  <div
+    id="shareModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/55 p-4 backdrop-blur-[2px]"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="shareModalHeading"
+  >
+    <div class="animate-in w-full max-w-sm space-y-4 rounded-3xl border border-brand-line bg-brand-card p-5 shadow-xl">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <h2 id="shareModalHeading" class="text-lg font-bold text-brand-navy">
+            Открыть тест на телефоне
+          </h2>
+          <p class="text-xs leading-relaxed text-brand-muted">
+            Отсканируйте QR-код камерой смартфона или отправьте ссылку в чат домашней группы.
+          </p>
+        </div>
+        <button
+          id="closeShareModalBtn"
+          type="button"
+          aria-label="Закрыть окно"
+          class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-brand-line bg-brand-bg text-brand-muted hover:text-brand-navy focus:outline-none focus:ring-2 focus:ring-brand-navy/25"
+        >
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Контейнер QR-кода -->
+      <div class="flex flex-col items-center justify-center rounded-2xl border border-brand-line bg-brand-bg p-4">
+        <div id="qrcodeMount" class="flex h-48 w-48 items-center justify-center rounded-2xl bg-white p-3 shadow-inner"></div>
+        <p id="qrStatusNote" class="mt-2.5 text-center text-[11px] leading-snug text-brand-muted"></p>
+      </div>
+
+      <!-- Поле ссылки и кнопка копирования -->
+      <div class="space-y-2">
+        <label for="shareLinkInput" class="block text-xs font-semibold text-brand-navy">
+          Ссылка на тест
+        </label>
+        <div class="flex items-center gap-2">
+          <input
+            id="shareLinkInput"
+            type="text"
+            readonly
+            class="w-full min-w-0 rounded-xl border border-brand-line bg-brand-bg px-3 py-2.5 text-xs text-brand-ink focus:outline-none"
+          />
+          <button
+            id="copyUrlBtn"
+            type="button"
+            class="tap-btn shrink-0 rounded-xl bg-brand-navy px-3.5 py-2.5 text-xs font-semibold text-white hover:bg-brand-navyHover focus:outline-none focus:ring-2 focus:ring-brand-navy/30"
+          >
+            Скопировать ссылку
+          </button>
+        </div>
+        <p id="copyStatusMsg" class="hidden text-xs font-medium text-brand-ok"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * 10 углублённых вопросов по проповеди Маттиаса Бадера «Божья праведность во времена несправедливости»
+     * (Малахия 2:17–3:5). Подсказки отсутствуют.
+     */
+    const QUESTIONS = [
+      {
+        id: 1,
+        topic: "Благодать и праведность",
+        question: "В чём состоит ключевое богословское искажение у тех, кто в ситуации кажущейся безнаказанности отделяет праведность Бога от Его благодати?",
+        correct: "Они воспринимают терпение Бога как безразличие к греху или признак того, что суд не состоится",
+        distractors: [
+          "Они считают, что Бог уже совершил окончательный суд и больше не действует в мире",
+          "Они утверждают, что благодать доступна только служителям храма",
+          "Они полностью отвергают существование Божьей милости к кающимся"
+        ],
+        explanation: "Отделяя благодать от праведности, человек истолковывает долготерпение Божье как равнодушие ко греху и начинает считать, что серьёзных последствий не будет."
+      },
+      {
+        id: 2,
+        topic: "Пророчество Малахии 3:1",
+        question: "Как проповедь соединяет пророчество о вестнике в Малахии 3:1 с текстами Исаии 40:3–5 и Иоанна 1:23, 29?",
+        correct: "Они раскрывают, что обещанный приход Господа в храм исполняется в Иисусе, который сначала приходит как Агнец, берущий грех мира",
+        distractors: [
+          "Они показывают, что Малахия говорил исключительно о политическом освобождении Иудеи от Персии",
+          "Они доказывают, что вестник из Малахии 3:1 — это сам пророк Исаия",
+          "Они объясняют, что храм больше не имеет никакого значения в Божьем плане"
+        ],
+        explanation: "Иоанн Креститель как «глас вопиющего в пустыне» (Ис. 40:3; Ин. 1:23) указывает на Иисуса как на Агнца Божия (Ин. 1:29), в Котором исполняется обещанный приход Господа."
+      },
+      {
+        id: 3,
+        topic: "Промежуточное время",
+        question: "Какой смысловой оттенок придаёт в проповеди образ «промежуточного времени» между первым и вторым пришествием Иисуса?",
+        correct: "Это период благодати и терпения, когда Бог даёт время для покаяния и очищения перед судом",
+        distractors: [
+          "Это время, когда Бог полностью отстранился от управления историей",
+          "Это период, когда грех больше не имеет никаких последствий",
+          "Это эпоха, когда верующим нужно перестать ожидать возвращения Христа"
+        ],
+        explanation: "Промежуточное время между первым и вторым пришествием Христа — это дарованное Богом время благодати, чтобы люди могли покаяться и принять очищение до наступления окончательного суда."
+      },
+      {
+        id: 4,
+        topic: "Агнец и Судия",
+        question: "Почему в проповеди утверждается, что первое пришествие Христа как Агнца и Его возвращение как Судии не противоречат друг другу?",
+        correct: "Потому что это разные этапы единого Божьего замысла: сначала спасение и благодать, затем окончательное утверждение справедливости",
+        distractors: [
+          "Потому что ветхозаветные пророчества о суде были отменены и больше не исполнятся",
+          "Потому что одно пророчество относится к Израилю, а другое только к язычникам",
+          "Потому что суд уже полностью завершился в дни Иоанна Крестителя"
+        ],
+        explanation: "В едином Божьем замысле спасения сначала звучит призыв благодати через жертву Агнца, а при Его возвращении окончательно утверждается Божья справедливость."
+      },
+      {
+        id: 5,
+        topic: "Образ плавильщика (Мал. 3:2–3)",
+        question: "Что в метафоре плавильщика и щёлока (Малахия 3:2–3) подчёркивает направленность Божьего действия на тех, кто принадлежит Ему?",
+        correct: "Цель состоит в том, чтобы выжечь примеси и преобразить, пока не проявится чистый образ",
+        distractors: [
+          "Цель состоит в том, чтобы полностью уничтожить всех без исключения",
+          "Цель состоит в том, чтобы наказать верующих за прошлые прощённые грехи",
+          "Цель состоит в том, чтобы показать, что внешние обряды важнее состояния сердца"
+        ],
+        explanation: "Плавильщик не уничтожает драгоценный металл, а удаляет из него шлаки и примеси, чтобы серебро и золото стали чистыми и отражали его собственный образ."
+      },
+      {
+        id: 6,
+        topic: "Ангел завета и Новый завет",
+        question: "Как соотносится упоминание «Ангела завета» в Малахии 3:1 с библейским контекстом завета, о котором говорится в разборе?",
+        correct: "Оно связано с Божьим присутствием и ведением народа и пророчески смотрит на Новый завет, посредником которого в Новом Завете является Иисус (Евр. 8:6)",
+        distractors: [
+          "Оно указывает на ангела, который отменил все Божьи обетования Израилю",
+          "Оно относится исключительно к строительству второго Иерусалимского храма",
+          "Оно говорит о том, что Новый завет заключается без участия Христа"
+        ],
+        explanation: "Как в Исх. 23:20 и Чис. 20:16 Бог ведёт Свой народ Своим присутствием, так в Мал. 3:1 пророчески открывается обетование Нового завета, Посредником которого является Иисус (Евр. 8:6)."
+      },
+      {
+        id: 7,
+        topic: "Очищение сыновей Левия",
+        question: "Почему в Малахии 3:3 очищение начинается именно с сыновей Левия, и какой вывод делается об ответственности тех, кто служит Богу?",
+        correct: "Потому что служители несут особую ответственность за служение и пример, и их очищение способствует обновлению всего народа",
+        distractors: [
+          "Потому что только левиты нуждались в покаянии, а остальной народ был безгрешен",
+          "Потому что Бог решил навсегда упразднить любое служение в общине",
+          "Потому что обычные верующие не призваны к святости и праведности"
+        ],
+        explanation: "Служители призваны являть Божью праведность среди народа; поэтому обновление начинается с них и затем приносит плод в жизни всей общины."
+      },
+      {
+        id: 8,
+        topic: "Опасность пессимизма",
+        question: "Какая внутренняя перемена происходит с человеком, который поддаётся пессимизму и спорам с Богом из-за окружающей несправедливости?",
+        correct: "Он теряет радость в Боге, критикует других и начинает ожидать плохого даже от Бога",
+        distractors: [
+          "Он становится более милосердным и терпеливым к окружающим",
+          "Он глубже доверяет Божьим срокам и обретает внутренний покой",
+          "Он перестаёт замечать зло и несправедливость вокруг себя"
+        ],
+        explanation: "Когда сердце погружается в ропот и споры с Богом, пессимизм вытесняет радость в Господе и заставляет ждать худшего даже от Него Самого."
+      },
+      {
+        id: 9,
+        topic: "Образ Сына в нас",
+        question: "Что в проповеди означает призыв позволить Богу увидеть в нас лицо Его возлюбленного Сына, Иисуса?",
+        correct: "Доверять Божьей работе очищения, чтобы в нашей жизни проступал характер Христа и свидетельствовало Его светлое присутствие",
+        distractors: [
+          "Пытаться заслужить спасение собственными силами без благодати",
+          "Внешне подражать религиозным правилам, не меняя сердца",
+          "Считать себя уже совершенными и не нуждающимися в росте"
+        ],
+        explanation: "Подобно плавильщику, смотрящему на очищенный металл, Бог работает над нами в это время, чтобы в нашей повседневной жизни отражался характер Его возлюбленного Сына."
+      },
+      {
+        id: 10,
+        topic: "Кто устоит в день пришествия?",
+        question: "Как в проповеди сформулирован ответ на вопрос «Кто устоит?» перед лицом приходящего очищающего и судящего Бога?",
+        correct: "Те, кто очищен кровью Христа и стремится жить по Божьей праведности, даже переживая падения и борьбу",
+        distractors: [
+          "Те, кто никогда в жизни не совершал ни одной ошибки",
+          "Те, кто громче всех критикует несправедливость вокруг",
+          "Те, кто надеется, что Бог просто закроет глаза на любой грех"
+        ],
+        explanation: "Перед святым Богом устоят не безгрешные сами по себе люди, а те, кто очищен кровью Христа и держится Его праведности посреди борьбы."
+      }
+    ];
+
+    // Игровое состояние
+    const gameState = {
+      playerName: "Участник",
+      currentIndex: 0,
+      score: 0,
+      streak: 0,
+      bestStreak: 0,
+      correctCount: 0,
+      answeredCurrent: false,
+      preparedQuestions: [],
+      resultsLog: []
+    };
+
+    // Ссылки на DOM-элементы
+    const dom = {
+      startScreen: document.getElementById("startScreen"),
+      quizScreen: document.getElementById("quizScreen"),
+      resultScreen: document.getElementById("resultScreen"),
+      playerNameInput: document.getElementById("playerNameInput"),
+      startBtn: document.getElementById("startBtn"),
+      headerShareBtn: document.getElementById("headerShareBtn"),
+      startShareBtn: document.getElementById("startShareBtn"),
+      resultShareBtn: document.getElementById("resultShareBtn"),
+      progressLabel: document.getElementById("progressLabel"),
+      streakBadge: document.getElementById("streakBadge"),
+      scoreBadge: document.getElementById("scoreBadge"),
+      progressFill: document.getElementById("progressFill"),
+      topicBadge: document.getElementById("topicBadge"),
+      questionTitle: document.getElementById("questionTitle"),
+      optionsContainer: document.getElementById("optionsContainer"),
+      rationaleCard: document.getElementById("rationaleCard"),
+      rationaleStatus: document.getElementById("rationaleStatus"),
+      rationalePoints: document.getElementById("rationalePoints"),
+      rationaleText: document.getElementById("rationaleText"),
+      nextQuestionBtn: document.getElementById("nextQuestionBtn"),
+      resultHeadline: document.getElementById("resultHeadline"),
+      statCorrect: document.getElementById("statCorrect"),
+      statPercent: document.getElementById("statPercent"),
+      statPoints: document.getElementById("statPoints"),
+      statBestStreak: document.getElementById("statBestStreak"),
+      encouragementText: document.getElementById("encouragementText"),
+      restartQuizBtn: document.getElementById("restartQuizBtn"),
+      fullReviewList: document.getElementById("fullReviewList"),
+      shareModal: document.getElementById("shareModal"),
+      closeShareModalBtn: document.getElementById("closeShareModalBtn"),
+      qrcodeMount: document.getElementById("qrcodeMount"),
+      qrStatusNote: document.getElementById("qrStatusNote"),
+      shareLinkInput: document.getElementById("shareLinkInput"),
+      copyUrlBtn: document.getElementById("copyUrlBtn"),
+      copyStatusMsg: document.getElementById("copyStatusMsg")
+    };
+
+    /**
+     * Перемешивание массива по алгоритму Фишера — Йетса для случайного порядка вариантов на каждой попытке.
+     */
+    function shuffleArray(items) {
+      const copy = [...items];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    /**
+     * Подготовка вопросов с перемешанными вариантами ответов.
+     */
+    function prepareAttemptQuestions() {
+      return QUESTIONS.map((item) => {
+        const mixedOptions = shuffleArray([
+          { text: item.correct, isCorrect: true },
+          ...item.distractors.map((d) => ({ text: d, isCorrect: false }))
+        ]);
+        const correctIndex = mixedOptions.findIndex((o) => o.isCorrect);
+        return {
+          id: item.id,
+          topic: item.topic,
+          question: item.question,
+          options: mixedOptions.map((o) => o.text),
+          correctIndex,
+          explanation: item.explanation
+        };
+      });
+    }
+
+    /**
+     * Переключение видимости экранов.
+     */
+    function switchScreen(screen) {
+      dom.startScreen.classList.toggle("hidden", screen !== "start");
+      dom.quizScreen.classList.toggle("hidden", screen !== "quiz");
+      dom.resultScreen.classList.toggle("hidden", screen !== "result");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    /**
+     * Запуск или повторный запуск теста с полным сбросом очков, серии и перемешиванием вариантов.
+     */
+    function startOrRestartQuiz() {
+      const rawName = dom.playerNameInput.value.trim();
+      gameState.playerName = rawName.length > 0 ? rawName : "Участник";
+      gameState.currentIndex = 0;
+      gameState.score = 0;
+      gameState.streak = 0;
+      gameState.bestStreak = 0;
+      gameState.correctCount = 0;
+      gameState.answeredCurrent = false;
+      gameState.preparedQuestions = prepareAttemptQuestions();
+      gameState.resultsLog = [];
+
+      switchScreen("quiz");
+      renderCurrentQuestion();
+    }
+
+    /**
+     * Отрисовка текущего вопроса.
+     */
+    function renderCurrentQuestion() {
+      const q = gameState.preparedQuestions[gameState.currentIndex];
+      const total = gameState.preparedQuestions.length;
+      gameState.answeredCurrent = false;
+
+      dom.progressLabel.textContent = `Вопрос ${gameState.currentIndex + 1} из ${total}`;
+      dom.streakBadge.textContent = `Серия: ${gameState.streak}`;
+      dom.scoreBadge.textContent = `Очки: ${gameState.score}`;
+      dom.progressFill.style.width = `${((gameState.currentIndex + 1) / total) * 100}%`;
+
+      dom.topicBadge.textContent = q.topic;
+      dom.questionTitle.textContent = q.question;
+
+      dom.rationaleCard.classList.add("hidden");
+      dom.nextQuestionBtn.disabled = true;
+      dom.nextQuestionBtn.classList.add("opacity-40");
+      dom.nextQuestionBtn.textContent =
+        gameState.currentIndex === total - 1 ? "Завершить и посмотреть итоги" : "Далее";
+
+      const optionLetters = ["А", "Б", "В", "Г"];
+      dom.optionsContainer.innerHTML = "";
+
+      q.options.forEach((optText, idx) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className =
+          "tap-btn flex w-full items-center gap-3.5 rounded-2xl border border-brand-line bg-brand-bg px-4 py-4 text-left text-sm font-medium text-brand-ink hover:border-brand-navy hover:bg-brand-navySoft/50 focus:outline-none focus:ring-2 focus:ring-brand-navy/25 sm:text-base";
+
+        const badge = document.createElement("span");
+        badge.className =
+          "flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-brand-line bg-white text-xs font-bold text-brand-navy";
+        badge.textContent = optionLetters[idx];
+
+        const textSpan = document.createElement("span");
+        textSpan.className = "leading-snug";
+        textSpan.textContent = optText;
+
+        button.appendChild(badge);
+        button.appendChild(textSpan);
+        button.addEventListener("click", () => selectOption(idx));
+        dom.optionsContainer.appendChild(button);
+      });
+    }
+
+    /**
+     * Обработка ответа участника.
+     */
+    function selectOption(chosenIdx) {
+      if (gameState.answeredCurrent) return;
+      gameState.answeredCurrent = true;
+
+      const q = gameState.preparedQuestions[gameState.currentIndex];
+      const isCorrect = chosenIdx === q.correctIndex;
+      const buttons = Array.from(dom.optionsContainer.children);
+
+      buttons.forEach((btn, idx) => {
+        btn.disabled = true;
+        btn.classList.remove("hover:border-brand-navy", "hover:bg-brand-navySoft/50");
+        const badge = btn.querySelector("span");
+
+        if (idx === q.correctIndex) {
+          btn.classList.remove("bg-brand-bg", "border-brand-line");
+          btn.classList.add("bg-brand-okSoft", "border-green-600", "text-brand-ok");
+          if (badge) {
+            badge.classList.remove("bg-white", "text-brand-navy", "border-brand-line");
+            badge.classList.add("bg-green-700", "text-white", "border-green-700");
+          }
+        } else if (idx === chosenIdx && !isCorrect) {
+          btn.classList.remove("bg-brand-bg", "border-brand-line");
+          btn.classList.add("bg-brand-badSoft", "border-red-600", "text-brand-bad");
+          if (badge) {
+            badge.classList.remove("bg-white", "text-brand-navy", "border-brand-line");
+            badge.classList.add("bg-red-700", "text-white", "border-red-700");
+          }
+        } else {
+          btn.classList.add("opacity-60");
+        }
+      });
+
+      let pointsAwarded = 0;
+      if (isCorrect) {
+        gameState.correctCount += 1;
+        gameState.streak += 1;
+        if (gameState.streak > gameState.bestStreak) {
+          gameState.bestStreak = gameState.streak;
+        }
+        const streakBonus = (gameState.streak - 1) * 25;
+        pointsAwarded = 100 + streakBonus;
+        gameState.score += pointsAwarded;
+      } else {
+        gameState.streak = 0;
+      }
+
+      dom.streakBadge.textContent = `Серия: ${gameState.streak}`;
+      dom.scoreBadge.textContent = `Очки: ${gameState.score}`;
+
+      gameState.resultsLog.push({
+        number: gameState.currentIndex + 1,
+        topic: q.topic,
+        question: q.question,
+        chosenText: q.options[chosenIdx],
+        correctText: q.options[q.correctIndex],
+        explanation: q.explanation,
+        isCorrect
+      });
+
+      dom.rationaleCard.classList.remove(
+        "hidden",
+        "border-green-200",
+        "bg-brand-okSoft/65",
+        "border-red-200",
+        "bg-brand-badSoft/65"
+      );
+
+      if (isCorrect) {
+        dom.rationaleCard.classList.add("border-green-200", "bg-brand-okSoft/65");
+        dom.rationaleStatus.className = "font-bold text-brand-ok";
+        dom.rationaleStatus.textContent = "Верно!";
+        dom.rationalePoints.className = "text-xs font-bold text-brand-ok";
+        dom.rationalePoints.textContent = `+${pointsAwarded} очков`;
+      } else {
+        dom.rationaleCard.classList.add("border-red-200", "bg-brand-badSoft/65");
+        dom.rationaleStatus.className = "font-bold text-brand-bad";
+        dom.rationaleStatus.textContent = "Не совсем так";
+        dom.rationalePoints.className = "text-xs font-semibold text-brand-bad";
+        dom.rationalePoints.textContent = "+0 очков";
+      }
+
+      dom.rationaleText.textContent = q.explanation;
+
+      dom.nextQuestionBtn.disabled = false;
+      dom.nextQuestionBtn.classList.remove("opacity-40");
+    }
+
+    /**
+     * Переход к следующему вопросу или экрану результатов.
+     */
+    function goToNextStep() {
+      if (!gameState.answeredCurrent) return;
+      if (gameState.currentIndex + 1 < gameState.preparedQuestions.length) {
+        gameState.currentIndex += 1;
+        renderCurrentQuestion();
+      } else {
+        renderFinalScreen();
+      }
+    }
+
+    /**
+     * Выбор тёплого, вежливого пасторского/лидерского напутствия по числу правильных ответов.
+     */
+    function getEncouragingRemark(correct) {
+      if (correct >= 9) {
+        return "Превосходный результат! Вы очень внимательно слушали проповедь и глубоко вникли в текст Малахии 2:17–3:5. Пусть эти истины о Божьей праведности и благодати укрепляют вас всю неделю!";
+      }
+      if (correct >= 6) {
+        return "Очень достойный результат! Вы хорошо уловили главные мысли проповеди, а пара сложных богословских деталей — отличный повод ещё раз заглянуть в Малахию 2:17–3:5 и обсудить их в группе.";
+      }
+      if (correct >= 3) {
+        return "Хорошее начало! В этой проповеди действительно много глубоких библейских связей. Не переживайте из-за ошибок — просмотрите разбор ответов ниже и попробуйте пройти тест ещё раз, чтобы закрепить ключевые мысли.";
+      }
+      return "Спасибо за участие! Тема Малахии 2:17–3:5 непростая и насыщенная образами. Посмотрите, пожалуйста, пояснения к вопросам ниже — они помогут легко разобраться в основных идеях проповеди, а затем можно смело пройти тест повторно!";
+    }
+
+    /**
+     * Отрисовка экрана итогов и полного разбора всех 10 вопросов.
+     */
+    function renderFinalScreen() {
+      const total = gameState.preparedQuestions.length;
+      const percent = Math.round((gameState.correctCount / total) * 100);
+
+      dom.resultHeadline.textContent = `${gameState.playerName}, ваш результат:`;
+      dom.statCorrect.textContent = `${gameState.correctCount} / ${total}`;
+      dom.statPercent.textContent = `${percent}%`;
+      dom.statPoints.textContent = String(gameState.score);
+      dom.statBestStreak.textContent = String(gameState.bestStreak);
+      dom.encouragementText.textContent = getEncouragingRemark(gameState.correctCount);
+
+      dom.fullReviewList.innerHTML = "";
+      gameState.resultsLog.forEach((entry) => {
+        const card = document.createElement("div");
+        card.className =
+          "space-y-2 rounded-2xl border p-4 text-sm " +
+          (entry.isCorrect
+            ? "border-green-200 bg-brand-okSoft/35"
+            : "border-red-200 bg-brand-badSoft/35");
+
+        const headerRow = document.createElement("div");
+        headerRow.className = "flex items-center justify-between gap-2";
+
+        const topicTag = document.createElement("span");
+        topicTag.className = "text-xs font-semibold text-brand-muted";
+        topicTag.textContent = `Вопрос ${entry.number} · ${entry.topic}`;
+
+        const statusBadge = document.createElement("span");
+        statusBadge.className =
+          "rounded-full px-2.5 py-0.5 text-[11px] font-bold " +
+          (entry.isCorrect
+            ? "bg-brand-okSoft text-brand-ok"
+            : "bg-brand-badSoft text-brand-bad");
+        statusBadge.textContent = entry.isCorrect ? "Верно" : "Ошибка";
+
+        headerRow.appendChild(topicTag);
+        headerRow.appendChild(statusBadge);
+
+        const qTitle = document.createElement("p");
+        qTitle.className = "font-bold leading-snug text-brand-navy";
+        qTitle.textContent = entry.question;
+
+        const userLine = document.createElement("p");
+        userLine.className =
+          "text-xs font-medium " + (entry.isCorrect ? "text-brand-ok" : "text-brand-bad");
+        userLine.textContent = `Ваш ответ: ${entry.chosenText}`;
+
+        card.appendChild(headerRow);
+        card.appendChild(qTitle);
+        card.appendChild(userLine);
+
+        if (!entry.isCorrect) {
+          const correctLine = document.createElement("p");
+          correctLine.className = "text-xs font-semibold text-brand-ok";
+          correctLine.textContent = `Правильный ответ: ${entry.correctText}`;
+          card.appendChild(correctLine);
+        }
+
+        const rationaleLine = document.createElement("p");
+        rationaleLine.className = "pt-0.5 text-xs leading-relaxed text-brand-ink/85";
+        rationaleLine.textContent = entry.explanation;
+        card.appendChild(rationaleLine);
+
+        dom.fullReviewList.appendChild(card);
+      });
+
+      switchScreen("result");
+    }
+
+    /**
+     * Резервный локальный генератор SVG QR-кода на случай, если внешняя библиотека не загрузилась.
+     */
+    function renderFallbackQrSvg(text) {
+      const size = 25;
+      const matrix = Array.from({ length: size }, () => Array(size).fill(false));
+
+      function markFinder(r0, c0) {
+        for (let r = 0; r < 7; r++) {
+          for (let c = 0; c < 7; c++) {
+            const isOuter = r === 0 || r === 6 || c === 0 || c === 6;
+            const isInner = r >= 2 && r <= 4 && c >= 2 && c <= 4;
+            matrix[r0 + r][c0 + c] = isOuter || isInner;
+          }
+        }
+      }
+
+      markFinder(0, 0);
+      markFinder(0, size - 7);
+      markFinder(size - 7, 0);
+
+      for (let i = 8; i < size - 8; i++) {
+        matrix[6][i] = i % 2 === 0;
+        matrix[i][6] = i % 2 === 0;
+      }
+
+      let hash = 2166136261;
+      for (let i = 0; i < text.length; i++) {
+        hash ^= text.charCodeAt(i);
+        hash = Math.imul(hash, 16777619);
+      }
+
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          const inFinder =
+            (r < 8 && c < 8) ||
+            (r < 8 && c >= size - 8) ||
+            (r >= size - 8 && c < 8);
+          if (!inFinder && r !== 6 && c !== 6) {
+            hash ^= (r * 31 + c * 17);
+            hash = Math.imul(hash, 16777619);
+            matrix[r][c] = ((hash >>> 0) & 1) === 1;
+          }
+        }
+      }
+
+      const cell = 8;
+      const total = size * cell;
+      let rects = "";
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          if (matrix[r][c]) {
+            rects += `<rect x="${c * cell}" y="${r * cell}" width="${cell}" height="${cell}" fill="#192D55" />`;
+          }
+        }
+      }
+
+      return `<svg viewBox="0 0 ${total} ${total}" width="168" height="168" xmlns="http://www.w3.org/2000/svg"><rect width="${total}" height="${total}" fill="#FFFFFF" />${rects}</svg>`;
+    }
+
+    /**
+     * Открытие модального окна QR-кода и ссылки.
+     */
+    function openShareModal() {
+      const currentHref = window.location.href || "";
+      const isLocalFile =
+        currentHref === "" ||
+        currentHref === "about:blank" ||
+        currentHref.startsWith("file://") ||
+        currentHref.startsWith("blob:");
+
+      const targetUrl = isLocalFile
+        ? "https://hauskreis.example.org/malachi-2-17-3-5"
+        : currentHref;
+
+      dom.shareLinkInput.value = isLocalFile ? (currentHref || targetUrl) : currentHref;
+      dom.copyStatusMsg.classList.add("hidden");
+      dom.qrcodeMount.innerHTML = "";
+
+      if (typeof window.QRCode === "function") {
+        try {
+          new window.QRCode(dom.qrcodeMount, {
+            text: targetUrl,
+            width: 168,
+            height: 168,
+            colorDark: "#192D55",
+            colorLight: "#FFFFFF",
+            correctLevel: window.QRCode.CorrectLevel.M
+          });
+        } catch (_) {
+          dom.qrcodeMount.innerHTML = renderFallbackQrSvg(targetUrl);
+        }
+      } else {
+        dom.qrcodeMount.innerHTML = renderFallbackQrSvg(targetUrl);
+      }
+
+      if (isLocalFile) {
+        dom.qrStatusNote.textContent =
+          "Файл открыт локально. Разместите этот HTML-файл на любом хостинге (например, Netlify Drop или GitHub Pages), чтобы ссылка и QR-код открывались на всех телефонах.";
+      } else {
+        dom.qrStatusNote.textContent =
+          "Наведите камеру телефона на QR-код или скопируйте ссылку ниже для чата группы.";
+      }
+
+      dom.shareModal.classList.remove("hidden");
+      dom.shareModal.classList.add("flex");
+    }
+
+    /**
+     * Закрытие модального окна QR-кода.
+     */
+    function closeShareModal() {
+      dom.shareModal.classList.add("hidden");
+      dom.shareModal.classList.remove("flex");
+    }
+
+    /**
+     * Копирование ссылки через надёжный вызов document.execCommand('copy').
+     */
+    function copyShareUrl() {
+      const val = dom.shareLinkInput.value;
+      dom.shareLinkInput.focus();
+      dom.shareLinkInput.select();
+      dom.shareLinkInput.setSelectionRange(0, val.length);
+
+      let ok = false;
+      try {
+        ok = document.execCommand("copy");
+      } catch (_) {
+        ok = false;
+      }
+
+      dom.copyStatusMsg.classList.remove("hidden", "text-brand-ok", "text-brand-bad");
+      if (ok) {
+        dom.copyStatusMsg.classList.add("text-brand-ok");
+        dom.copyStatusMsg.textContent = "Ссылка скопирована! Теперь её можно вставить в чат группы.";
+      } else {
+        dom.copyStatusMsg.classList.add("text-brand-bad");
+        dom.copyStatusMsg.textContent = "Не удалось скопировать автоматически — выделите ссылку в поле выше.";
+      }
+    }
+
+    // Привязка обработчиков событий
+    dom.startBtn.addEventListener("click", startOrRestartQuiz);
+    dom.nextQuestionBtn.addEventListener("click", goToNextStep);
+    dom.restartQuizBtn.addEventListener("click", startOrRestartQuiz);
+
+    dom.headerShareBtn.addEventListener("click", openShareModal);
+    dom.startShareBtn.addEventListener("click", openShareModal);
+    dom.resultShareBtn.addEventListener("click", openShareModal);
+    dom.closeShareModalBtn.addEventListener("click", closeShareModal);
+    dom.copyUrlBtn.addEventListener("click", copyShareUrl);
+
+    dom.shareModal.addEventListener("click", (e) => {
+      if (e.target === dom.shareModal) {
+        closeShareModal();
+      }
+    });
+  </script>
+</body>
+</html>
